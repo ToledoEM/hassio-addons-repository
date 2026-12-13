@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-12",
   "rows": [
     {
       "slug": "bentopdf",
@@ -10,7 +10,7 @@
     {
       "slug": "bentopdf",
       "arch": "amd64",
-      "downloads": 276,
+      "downloads": 278,
       "created": "2026-04-03T09:31:21Z"
     },
     {
