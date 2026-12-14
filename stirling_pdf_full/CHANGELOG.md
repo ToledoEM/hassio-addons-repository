@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.6.1
+
+- Automated upstream update to 3.6.1.
+- Details: <https://hub.docker.com/r/stirlingtools/stirling-pdf/tags?name=3.6.1>
+
 ## 3.5.0
 
 - Automated upstream update to 3.5.0.
