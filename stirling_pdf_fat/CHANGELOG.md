@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.6.1-fat
+
+- Automated upstream update to 3.6.1-fat.
+- Details: <https://hub.docker.com/r/stirlingtools/stirling-pdf/tags?name=3.6.1-fat>
+
 ## 3.5.0-fat
 
 - Automated upstream update to 3.5.0-fat.
