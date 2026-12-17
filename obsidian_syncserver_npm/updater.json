@@ -1,6 +1,6 @@
 {
   "source": "dockerhub",
   "upstream_repo": "library/couchdb",
-  "upstream_version": "3.5.3",
-  "last_update": "2026-10-15"
+  "upstream_version": "3.5.4",
+  "last_update": "2026-12-17"
 }
