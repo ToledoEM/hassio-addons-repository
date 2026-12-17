@@ -1,6 +1,6 @@
 # Global build args must be declared before the first FROM to be usable there.
 ARG BUILD_FROM=jc21/nginx-proxy-manager:latest
-ARG UPSTREAM_VERSION=3.5.3
+ARG UPSTREAM_VERSION=3.5.4
 
 # Stage 1: source of the CouchDB runtime. CouchDB ships a self-contained
 # release under /opt/couchdb, including its own Erlang runtime (erts-*), so
