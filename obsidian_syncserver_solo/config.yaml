@@ -1,7 +1,7 @@
 name: "Obsidian Sync Server"
 slug: obsidian_syncserver_solo
 description: "Self-hosted Obsidian LiveSync backend on CouchDB. Plain HTTP — put your own reverse proxy in front for TLS."
-version: "3.5.3"
+version: "3.5.4"
 url: "https://github.com/ToledoEM/hassio-addons-repository/tree/main/obsidian_syncserver_solo"
 arch:
   - amd64
