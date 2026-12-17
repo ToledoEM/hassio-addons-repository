@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.5.4
+
+- Automated upstream update to 3.5.4.
+- Details: <https://hub.docker.com/r/library/couchdb/tags?name=3.5.4>
+
 ## 3.5.3
 
 - Automated upstream update to 3.5.3.
