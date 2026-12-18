@@ -1,6 +1,6 @@
 {
   "source": "dockerhub",
   "upstream_repo": "stirlingtools/stirling-pdf",
-  "upstream_version": "3.6.1",
-  "last_update": "2026-12-14"
+  "upstream_version": "3.6.2",
+  "last_update": "2026-12-18"
 }
