@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-19",
   "rows": [
     {
       "slug": "bentopdf",
@@ -28,13 +28,13 @@
     {
       "slug": "manyfold_solo",
       "arch": "aarch64",
-      "downloads": 432,
+      "downloads": 472,
       "created": "2026-04-03T09:31:26Z"
     },
     {
       "slug": "manyfold_solo",
       "arch": "amd64",
-      "downloads": 352,
+      "downloads": 354,
       "created": "2026-04-03T09:31:22Z"
     },
     {
@@ -64,7 +64,7 @@
     {
       "slug": "obsidian_syncserver_solo",
       "arch": "aarch64",
-      "downloads": 8,
+      "downloads": 10,
       "created": "2026-08-12T10:31:21Z"
     },
     {
@@ -100,13 +100,13 @@
     {
       "slug": "stirling_pdf_full",
       "arch": "aarch64",
-      "downloads": 187,
+      "downloads": 195,
       "created": "2026-04-03T09:31:49Z"
     },
     {
       "slug": "stirling_pdf_full",
       "arch": "amd64",
-      "downloads": 226,
+      "downloads": 238,
       "created": "2026-04-03T09:32:51Z"
     },
     {
@@ -118,7 +118,7 @@
     {
       "slug": "stirling_pdf_ultra_lite",
       "arch": "amd64",
-      "downloads": 50,
+      "downloads": 54,
       "created": "2026-05-26T14:20:52Z"
     }
   ]
