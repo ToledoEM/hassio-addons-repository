@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.157.0
+
+- Automated upstream update to 0.157.0.
+- Details: <https://github.com/manyfold3d/manyfold/releases/tag/v0.157.0>
+
 ## 0.156.0
 
 - Automated upstream update to 0.156.0.
