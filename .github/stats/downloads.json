@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2027-01-02",
   "rows": [
     {
       "slug": "bentopdf",
       "arch": "aarch64",
-      "downloads": 201,
+      "downloads": 203,
       "created": "2026-04-03T09:31:29Z"
     },
     {
@@ -28,25 +28,25 @@
     {
       "slug": "manyfold_solo",
       "arch": "aarch64",
-      "downloads": 480,
+      "downloads": 484,
       "created": "2026-04-03T09:31:26Z"
     },
     {
       "slug": "manyfold_solo",
       "arch": "amd64",
-      "downloads": 358,
+      "downloads": 366,
       "created": "2026-04-03T09:31:22Z"
     },
     {
       "slug": "nginx_webserver_proxy",
       "arch": "aarch64",
-      "downloads": 80,
+      "downloads": 97,
       "created": "2026-04-18T16:02:31Z"
     },
     {
       "slug": "nginx_webserver_proxy",
       "arch": "amd64",
-      "downloads": 86,
+      "downloads": 107,
       "created": "2026-04-18T16:02:19Z"
     },
     {
@@ -88,37 +88,37 @@
     {
       "slug": "stirling_pdf_fat",
       "arch": "aarch64",
-      "downloads": 35,
+      "downloads": 89,
       "created": "2026-05-20T12:36:15Z"
     },
     {
       "slug": "stirling_pdf_fat",
       "arch": "amd64",
-      "downloads": 55,
+      "downloads": 73,
       "created": "2026-05-20T12:35:30Z"
     },
     {
       "slug": "stirling_pdf_full",
       "arch": "aarch64",
-      "downloads": 199,
+      "downloads": 207,
       "created": "2026-04-03T09:31:49Z"
     },
     {
       "slug": "stirling_pdf_full",
       "arch": "amd64",
-      "downloads": 246,
+      "downloads": 252,
       "created": "2026-04-03T09:32:51Z"
     },
     {
       "slug": "stirling_pdf_ultra_lite",
       "arch": "aarch64",
-      "downloads": 62,
+      "downloads": 98,
       "created": "2026-05-26T14:21:18Z"
     },
     {
       "slug": "stirling_pdf_ultra_lite",
       "arch": "amd64",
-      "downloads": 68,
+      "downloads": 88,
       "created": "2026-05-26T14:20:52Z"
     }
   ]
